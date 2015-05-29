@@ -1,6 +1,6 @@
 # Bootstrap Server
 
-![Bootstrap Server](images/bootstrap-server.png)
+![Bootstrap Server](https://github.com/rmatil/p2pfs-bootstrap-server/wiki/images/bootstrap-server.png)
 
 ## Joining of the P2P network
 
